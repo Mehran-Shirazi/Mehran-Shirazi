@@ -9,7 +9,7 @@
 - ⚙️ Experienced with neural operators for surrogate modeling 
 - 🔧 Customizing neural operator architectures for complex geometries, irregular grids, and domain-specific constraints
 - 🚀 Experienced in large-scale training on HPC clusters, handling terabyte-scale HDF5 datasets 
-- 🌱 Passionate about high-performance simulation, geometry-aware learning, and physics-informed ML
+- 🌱 Passionate about high-performance simulation, geometry-aware learning, and physics-informed ML 
 
 - ### 🛠 Tech Stack
 
