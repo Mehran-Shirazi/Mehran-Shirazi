@@ -1,6 +1,6 @@
 [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mehran-shirazi/)
 [![Email](https://img.shields.io/badge/Email-shirazi.12%40osu.edu-blue?style=flat&logo=maildotru&logoColor=white)](mailto:shirazi.12@osu.edu)
-[![Github](https://img.shields.io/github/followers/hejazizo?label=Follow&style=social)](https://github.com/Mehran-Shirazi)
+[![Github](https://img.shields.io/github/followers/Mehran-Shirazi?label=Follow&style=social)](https://github.com/Mehran-Shirazi)
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Mehran-Shirazi)
 
 - 👋 Hi, I’m @Mehran-Shirazi
